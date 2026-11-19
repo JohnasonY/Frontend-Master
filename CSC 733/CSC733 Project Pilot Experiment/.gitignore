@@ -1,0 +1,11 @@
+.env
+.venv/
+.python/
+__pycache__/
+results/
+mlartifacts/
+mlruns/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
